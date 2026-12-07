@@ -91,7 +91,7 @@ export default function PaymentPage() {
   // bc1qtx7acjjmpeshnvg63f5jpas32g7d4kmj29ywgf;
 
   const WALLET_ADDRESS: Record<string, string> = {
-    btc: "bc1qtx7acjjmpeshnvg63f5jpas32g7d4kmj29ywgf",
+    btc: "bc1qschuzwyyxuxqasld0davxn63rupgg4pyz5t3wp",
     eth: "0x7f2D483A5A151cf0F14857090a406d0B0055eCAc",
     sol: "2VbK88Li6MVXeW4KSjABMsDVsDPeLCrh3YGrJ5Wdqsdf",
     usdt: "TQMeKf1vNs2SqRtvvFoXjvkhe7pBgWRDPD",
